@@ -1,6 +1,6 @@
 ![BK · unlimited. 黑白棋子落在橘色棋盤上。Machine learning / Local-first AI](./board.svg)
 
-# 嗨，我是 BK
+# About me
 
 我在國立中興大學資管系（NCHU MIS），也是 [Orange Lab](https://github.com/NCHU-Orange-Lab) 的一員。我專注於前沿時序模型研究，主要目標是降低模型的運算成本。
 
