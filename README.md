@@ -1,4 +1,4 @@
-![BK · unlimited. 黑白棋子落在橘色棋盤上。Machine learning / Local-first AI](./board.svg)
+![BK · unlimited. 黑白棋子落在橘色棋盤上。Researcher in Time Series Modeling](./board.svg?v=2)
 
 # About me
 
