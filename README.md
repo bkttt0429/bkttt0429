@@ -2,7 +2,7 @@
 
 # About me
 
-我在國立中興大學資管系（NCHU MIS），是 [Orange Lab](https://github.com/NCHU-Orange-Lab) 的一員。我專注於前沿時序模型研究，主要目標是降低模型的運算成本。
+I’m a member of [Orange Lab](https://github.com/NCHU-Orange-Lab) in the Department of Management Information Systems at National Chung Hsing University (NCHU). My research focuses on reducing the computational cost of state-of-the-art time series models.
 
 ## AI CUP 2026 · 圍棋
 
