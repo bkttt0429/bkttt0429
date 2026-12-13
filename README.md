@@ -4,18 +4,17 @@
 
 I’m a member of [Orange Lab](https://github.com/NCHU-Orange-Lab) in the Department of Management Information Systems at National Chung Hsing University (NCHU). My research focuses on reducing the computational cost of state-of-the-art time series models.
 
-## AI CUP 2026 · 圍棋
+## [AI CUP 2026](https://github.com/bkttt0429/AI_CUP_2026-2) · Go Player Identification
 
-在[秋季賽「圍棋棋力與風格預測」](https://www.aicup.tw/ai-cup-2026-competition)中，我們用 **Python、PyTorch 和 KataGo** 回答了兩個問題。
+Our team, **TEAM_11820**, ranked **1st on the private leaderboard** with a score of **0.9341401**. We analyzed patterns in Go moves to identify the five most likely players for each set of games. For the first 800 cases, we combined gameplay statistics with learned representations of individual games. For the remaining 800, we combined predictions from 136 sequence models.
 
-| 任務與隊伍 | Private Leaderboard |
-| :-- | :-- |
-| [玩家辨識](https://github.com/bkttt0429/AI_CUP_2026-2)<br>TEAM_11820 | **第 1 名**<br>0.9341401 |
-| [棋力預測](https://github.com/bkttt0429/AI_CUP_2026-1)<br>TEAM_11819 | **第 5 名**<br>0.7902471 |
+[Reproduction Guide](https://github.com/bkttt0429/AI_CUP_2026-2#5-重現) · [Model Ensemble & Results](https://github.com/bkttt0429/AI_CUP_2026-2/blob/main/docs/PID_FINAL_NUMBERS.md)
 
-**競賽一｜誰下的棋？** 在 [Go player identification](https://github.com/bkttt0429/AI_CUP_2026-2/blob/main/docs/PID_FINAL_NUMBERS.md) 中，我們把多局棋的落子習慣和候選玩家的棋譜比對，列出最可能的五位玩家。
+## [AI CUP 2026](https://github.com/bkttt0429/AI_CUP_2026-1) · Go Rank Prediction
 
-**競賽二｜棋力有多強？** 在 [Go rank prediction](https://github.com/bkttt0429/AI_CUP_2026-1/blob/main/docs/FINAL_PIPELINE.md) 中，我們分析每位玩家的 5 到 20 局棋，結合雙方的落子資訊，從十個等級中預測這位玩家的棋力。
+Our team, **TEAM_11819**, ranked **5th on the private leaderboard** with a score of **0.7902471**. We predicted each player’s rank across 10 skill levels using 5 to 20 games per player. We used KataGo to analyze both players’ moves, combined estimates from 24 models, and refined the predictions using information about opponents.
+
+[Reproduction Guide](https://github.com/bkttt0429/AI_CUP_2026-1#4-重現與核對) · [Prediction Pipeline](https://github.com/bkttt0429/AI_CUP_2026-1/blob/main/docs/FINAL_PIPELINE.md) · [Model Weights](https://github.com/bkttt0429/AI_CUP_2026-1#5-權重)
 
 ## Local-first AI
 
