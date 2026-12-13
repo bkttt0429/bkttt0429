@@ -1,4 +1,4 @@
-![BK · unlimited. 黑白棋子落在橘色棋盤上。Researcher in Time Series Modeling](./board.svg?v=2)
+![BK · unlimited. 黑白棋子落在橘色棋盤上。Research on State-of-the-Art Time Series Models](https://raw.githubusercontent.com/bkttt0429/bkttt0429/fc9e685cc1b8da6d8b25ea6ed1f35ee4c4b274af/board.svg)
 
 # About me
 
