@@ -2,7 +2,7 @@
 
 # 嗨，我是 BK
 
-我在國立中興大學資管系（NCHU MIS），也是 [Orange Lab](https://github.com/NCHU-Orange-Lab) 的一員。我喜歡從一連串動作裡找線索。看幾盤圍棋，能認出同一位棋手嗎？看一段運動影片，手機能指出哪個動作值得回看嗎？
+我在國立中興大學資管系（NCHU MIS），也是 [Orange Lab](https://github.com/NCHU-Orange-Lab) 的一員。我專注於前沿時序模型研究，主要目標是降低模型的運算成本。
 
 ## AI CUP 2026 · 圍棋
 
