@@ -16,16 +16,14 @@ Our team, **TEAM_11819**, ranked **5th on the private leaderboard** with a score
 
 [Reproduction Guide](https://github.com/bkttt0429/AI_CUP_2026-1#4-重現與核對) · [Prediction Pipeline](https://github.com/bkttt0429/AI_CUP_2026-1/blob/main/docs/FINAL_PIPELINE.md) · [Model Weights](https://github.com/bkttt0429/AI_CUP_2026-1#5-權重)
 
-## Local-first AI
+## [GemmaFit](https://github.com/bkttt0429/GemmaFit) · On-Device Movement Coaching
 
-### [GemmaFit](https://github.com/bkttt0429/GemmaFit) · 運動回饋
+GemmaFit helps Android users review their workouts by linking feedback to specific moments in a video. Built with **Kotlin and Jetpack Compose**, the app uses **MediaPipe Pose** and a set of rules to give real-time feedback. When the camera view is unclear, it explains what it can’t assess. With the model installed, **Gemma 4** uses LiteRT-LM to summarize each session on the device.
 
-這款 Android App 用 MediaPipe Pose 分析動作，讓使用者從摘要回到對應的影片畫面。即時提示由規則判斷，運動結束後才由手機上的 Gemma 4 整理摘要。鏡頭看不清楚時，App 會說明哪些動作無法判斷。
+[Demo Screenshots](https://github.com/bkttt0429/GemmaFit#demo-screenshots) · [Benchmarks](https://github.com/bkttt0429/GemmaFit/blob/main/docs/benchmark/README.md)
 
-`Kotlin` `Jetpack Compose` `MediaPipe` `LiteRT-LM` · [介面截圖](https://github.com/bkttt0429/GemmaFit#demo-screenshots) · [測試紀錄](https://github.com/bkttt0429/GemmaFit/blob/main/docs/benchmark/README.md)
+## [Verbeam](https://github.com/bkttt0429/Verbeam-) · Local-First Desktop Translation
 
-### [Verbeam](https://github.com/bkttt0429/Verbeam-) · 桌面翻譯
+Verbeam keeps terminology consistent across research papers, subtitles, and games by letting users share a glossary across projects. Built with **C# and Avalonia on .NET**, it uses **optical character recognition (OCR)** to capture text from the screen and can also translate web pages and documents directly. Users can run translation models locally or connect to an external API.
 
-讀論文、看字幕或玩遊戲時，可以用同一份詞彙表統一譯名。Verbeam 整合螢幕 OCR、網頁和文件翻譯，可選擇在本機執行模型或呼叫外部 API。
-
-`C#` `.NET` `Avalonia` `OCR` · [啟動桌面版](https://github.com/bkttt0429/Verbeam-#run) · [Ollama 設定](https://github.com/bkttt0429/Verbeam-/blob/main/docs/setup-ollama.md)
+[Run the Desktop App](https://github.com/bkttt0429/Verbeam-#run) · [Ollama Setup](https://github.com/bkttt0429/Verbeam-/blob/main/docs/setup-ollama.md)
