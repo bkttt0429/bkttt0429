@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="title desc">
 <title id="title">BK — unlimited.</title>
-<desc id="desc">BK 的黑白圍棋盤，橘色無限符號呼應個人標語。Researcher in Time Series Modeling.</desc>
+<desc id="desc">BK 的黑白圍棋盤，橘色無限符號呼應個人標語。Research on State-of-the-Art Time Series Models.</desc>
 <defs>
   <clipPath id="edge"><rect width="1200" height="340" rx="24"/></clipPath>
   <radialGradient id="ink" cx=".29" cy=".18" r=".82">
@@ -21,7 +21,7 @@
 </defs>
 <g clip-path="url(#edge)">
   <rect width="1200" height="340" fill="#18181b"/>
-  <g transform="translate(56 57)" fill="#fff9ee" fill-rule="evenodd">
+  <g transform="translate(56 32)" fill="#fff9ee" fill-rule="evenodd">
     <path d="M0 0H89Q145 0 145 48Q145 77 119 87Q153 95 153 130Q153 184 91 184H0ZM48 38V72H81Q98 72 98 55Q98 38 81 38ZM48 108V146H86Q105 146 105 127Q105 108 86 108Z"/>
     <path d="M167 0H216V70L274 0H332L261 82L336 184H276L229 117L216 131V184H167Z"/>
   </g>
@@ -29,7 +29,10 @@
     <path d="M487 91C514 54 541 62 541 91S514 128 487 91S433 54 433 91S460 128 487 91Z"/>
   </g>
   <text x="429" y="160" font-family="Consolas,monospace" font-size="22" letter-spacing="1" fill="#ff884c">unlimited.</text>
-  <text x="56" y="295" font-family="Arial,Helvetica,sans-serif" font-size="31" textLength="512" lengthAdjust="spacingAndGlyphs" font-weight="bold" fill="#fff9ee">Researcher in Time Series Modeling</text>
+  <g font-family="Arial,Helvetica,sans-serif" font-size="32" font-weight="bold" fill="#fff9ee">
+    <text x="56" y="273">Research on <tspan fill="#ff884c">State-of-the-Art</tspan></text>
+    <text x="56" y="312">Time Series Models</text>
+  </g>
   <g transform="translate(718 -131) rotate(12)">
     <rect width="790" height="660" fill="#ff702f"/>
     <rect width="790" height="660" fill="url(#grid)"/>
